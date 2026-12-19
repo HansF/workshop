@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+<defs>
+<path id="spark" fill="#ffd067" d="M0 -14Q2 -2 11 0Q2 2 0 14Q-2 2 -11 0Q-2 -2 0 -14"/>
+<g id="gift"><rect width="55" height="44" rx="4" fill="#ec503d"/><path d="M27 44V0M0 13H55M27 0C-10 -25 28 -21 27 0C44 -31 62 -8 27 0" fill="none" stroke="#ffce65" stroke-width="6"/></g>
+</defs>
+<g fill="#fffae7"><circle cx="67" cy="58" r="4"/><circle cx="225" cy="24" r="3"/><circle cx="269" cy="109" r="4"/><circle cx="34" cy="150" r="3"/><circle cx="109" cy="24" r="2"/><circle cx="296" cy="74" r="2"/><ellipse cx="160" cy="220" rx="151" ry="9"/></g>
+<use href="#spark" x="48" y="106"/><use href="#spark" x="248" y="64"/><use href="#spark" x="289" y="155"/>
+<path stroke="#fff4d8" stroke-width="11" d="M140 183v32m40 -32v32"/>
+<path stroke="#ee513c" stroke-width="14" stroke-linecap="round" d="M140 214h-14m54 0h14"/>
+<path fill="#79c48b" d="M160 25L91 105l30 -4 -53 52 38 -4 -52 39Q155 211 266 188L216 147l34 4 -51 -51 30 5Z"/>
+<path d="M160 5l8 15 18 2 -13 13 3 18 -16 -9 -16 9 3 -18 -13 -13 18 -2Z" fill="#ffce65"/>
+<path d="M97 160Q164 199 224 155" fill="none" stroke="#fff4d8" stroke-width="4"/>
+<g fill="#ee4936"><circle cx="113" cy="169" r="8"/><circle cx="191" cy="172" r="8"/><circle cx="176" cy="77" r="7"/></g>
+<g fill="#ffce65"><circle cx="152" cy="179" r="8"/><circle cx="215" cy="162" r="7"/><circle cx="133" cy="89" r="6"/></g>
+<path d="M136 117v7m47 -7v7m-35 6q12 18 24 0" stroke="#123f34" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M116 132h9m69 0h9" stroke="#ff9281" stroke-width="8" stroke-linecap="round"/>
+<use href="#gift" transform="translate(40 181) rotate(-6)"/><use href="#gift" transform="translate(229 187) scale(.8) rotate(5)"/>
+</svg>

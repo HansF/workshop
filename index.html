@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manifest voor agentic delivery</title></head>
+<body>
+<header><nav><strong>Workshop</strong><span id="status">Verbinden…</span><button id="share">Link kopiëren</button></nav>
+<section><div><small>✦ &nbsp; KERSTWORKSHOP &nbsp; / &nbsp; GENT</small>
+<h1>Manifest voor<br>agentic delivery</h1>
+<p>Stille nacht? Alleen als iedereen akkoord gaat.</p></div>
+<img src="./tree.svg" alt=""></section></header>
+<main>
+<div class="toolbar">
+<div class="tabs"><button id="read">1. Zelf lezen</button><button id="group">2. Samen bespreken</button></div>
+<label class="profile">Je naam (optioneel)
+<input id="name" maxlength="48" placeholder="Anoniem" autocomplete="off"></label>
+</div>
+<div class="bar"><h2 id="title"></h2><b id="count"></b></div>
+<p id="help"></p>
+<label hidden id="filter"><input type="checkbox" id="all"> Alle principes tonen</label>
+<p id="empty" hidden></p>
+<details id="suggest">
+<summary>Nieuw principe voorstellen</summary>
+<form id="proposal">
+<label>Titel<input id="headline" required maxlength="120" placeholder="We …"></label>
+<label>Toelichting<textarea id="reason" required maxlength="1800" placeholder="Wat spreken we af en waarom?"></textarea></label>
+<p>Je voorstel komt met je naam op de groepsagenda. Zonder naam verschijnt het als ‘Anoniem’.</p>
+<button class="save" disabled>Voorstel delen</button>
+</form>
+</details>
+<div id="list"></div>
+<footer>Deel de link alleen met je groep. Iedereen met de link kan de reacties lezen en de bespreekstatus wijzigen. Reacties worden lokaal bewaard en versleuteld gedeeld via Nostr.</footer>
+</main><script type="module" src="./src/main.js"></script></body></html>
